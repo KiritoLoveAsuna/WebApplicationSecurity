@@ -35,5 +35,5 @@ zip -r plug.zip index.php
 1. Location: Backend -> Theme Editor -> Theme Files -> 404 Template
 2. Replace with your rev php shell
 3.Access the 404 Template
-http://192.168.199.55/shenzi/404.php
+http://192.168.199.55/wp-content/themes/twentynineteen/404.php
 ```
