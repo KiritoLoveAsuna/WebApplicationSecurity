@@ -1,3 +1,9 @@
+### Urls
+https://inlanefreight.local/wp-sitemap.xml
+/wp-admin
+/wp-content
+/wp-content/plugins
+/wp-content/themes
 ### Enum
 ```
 sudo wpscan --url url
