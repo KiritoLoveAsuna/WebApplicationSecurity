@@ -15,6 +15,13 @@ enum users
 ```
 sudo wpscan --url https://ip/ --enumerate u
 ```
+manual enum
+```
+curl -s http://blog.inlanefreight.local | grep WordPress
+curl -s http://blog.inlanefreight.local/ | grep themes
+curl -s http://blog.inlanefreight.local/ | grep plugins
+curl -s http://blog.inlanefreight.local/?p=1 | grep plugins
+```
 
 ### Upload Plugin to RCE
 ```
