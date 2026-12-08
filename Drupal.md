@@ -13,7 +13,7 @@ curl -s http://drupal.inlanefreight.local/CHANGELOG.txt
 3. set Text format drop-down to PHP code
 4. After clicking save, we will be redirected to the new page, in this example http://drupal-qa.inlanefreight.local/node/3. Once saved, we can either request execute commands in the browser by appending ?dcfdd5e021a869fcc6dfaef8bf31377e=id to the end of the URL to run the id command
 ```
-> version 8
+Larger than version 8
 ```
 1. wget https://ftp.drupal.org/files/projects/php-8.x-1.1.tar.gz
 2. go to Administration > Reports > Available updates(may be under the Extend menu)
