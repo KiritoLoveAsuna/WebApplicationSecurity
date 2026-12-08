@@ -44,7 +44,7 @@ RewriteBase /
 7. curl -s drupal.inlanefreight.local/modules/captcha/shell.php?c=id
 ```
 # Drupalgeddon
-- **[CVE-2014-3704](https://nvd.nist.gov/vuln/detail/CVE-2014-3704)**, known as **Drupalgeddon**, affects versions 7.0 up to 7.31 and was fixed in version 7.32. This was a pre-authenticated SQL injection flaw that could be used to upload a malicious form or create a new admin user.
+- **[CVE-2014-3704](https://nvd.nist.gov/vuln/detail/CVE-2014-3704)**, known as **Drupalgeddon**, affects versions 7.0 up to 7.31 and was fixed in version 7.32. This was a pre-authenticated SQL injection flaw that could be used to upload a malicious form or create a new admin user. https://www.exploit-db.com/exploits/34992
 
 - **[CVE-2018-7600](https://nvd.nist.gov/vuln/detail/CVE-2018-7600)**, also known as **Drupalgeddon2**, is a remote code execution vulnerability, which affects versions of Drupal prior to 7.58 and 8.5.1. The vulnerability occurs due to insufficient input sanitization during user registration, allowing system-level commands to be maliciously injected.
 
