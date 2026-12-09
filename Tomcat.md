@@ -7,7 +7,12 @@ tomcat-users.xml file stores user credentials and their assigned roles.
 lib: holds the various JAR files needed for the correct functioning of Tomcat.  
 logs and temp: store temporary log files.    
 webapps: is the default webroot of Tomcat and hosts all the applications.   
-work: acts as a cache and is used to store data during runtime.
+work: acts as a cache and is used to store data during runtime.  
+
+/webapps
+
+<img width="742" height="451" alt="image" src="https://github.com/user-attachments/assets/084dae65-541f-44f2-ad4b-20f23f5dfd9c" />
+
 # Default Credentials
 Tomcat Manager & Host Manager
 ```
