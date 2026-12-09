@@ -1,3 +1,13 @@
+# Folder Structure
+<img width="442" height="517" alt="image" src="https://github.com/user-attachments/assets/67ce3f5c-a6a1-488e-9028-3ccf2f0f8dc5" />
+
+bin: stores scripts and binaries needed to start and run a Tomcat server.  
+conf: folder stores various configuration files used by Tomcat.  
+tomcat-users.xml file stores user credentials and their assigned roles.    
+lib: holds the various JAR files needed for the correct functioning of Tomcat.  
+logs and temp: store temporary log files.    
+webapps: is the default webroot of Tomcat and hosts all the applications.   
+work: acts as a cache and is used to store data during runtime.
 # Default Credentials
 Tomcat Manager & Host Manager
 ```
