@@ -1,3 +1,7 @@
+# Common Credentials
+```
+admin:admin
+```
 ### File Transfer
 ```
 PS C:\Users\Administrator\.jenkins\workspace\0xdf> copy \users\kohsuke\Documents\CEH.kdbx .
