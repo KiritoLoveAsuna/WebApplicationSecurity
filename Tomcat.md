@@ -18,6 +18,7 @@ Tomcat Manager & Host Manager
 ```
 tomcat:s3cret
 tomcat:tomcat
+tomcat:root
 admin:admin
 ```
 # Version Info
