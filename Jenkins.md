@@ -19,7 +19,7 @@ Mode                LastWriteTime         Length Name
 # Command Execution
 https://juejin.cn/post/7024025078396370975
 ```
-Leveraging script console
+Leveraging script console:http://jenkins.inlanefreight.local:8000/script
 
 println "whoami".execute().text
 println "ifconfig".execute().text
