@@ -13,13 +13,14 @@ work: acts as a cache and is used to store data during runtime.
 
 <img width="742" height="451" alt="image" src="https://github.com/user-attachments/assets/084dae65-541f-44f2-ad4b-20f23f5dfd9c" />
 
-# Default Credentials
+# Common Credentials
 Tomcat Manager & Host Manager
 ```
 tomcat:s3cret
 tomcat:tomcat
 tomcat:root
 admin:admin
+manager:manager
 ```
 # Version Info
 ```
