@@ -1,0 +1,2 @@
+# Default Credentials
+admin:changeme
