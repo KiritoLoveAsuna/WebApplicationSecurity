@@ -1,5 +1,6 @@
-# GitLab version number
-/help
+# GitLab sensitive data
+/help  
+/explore
 # GitLab Community Edition (CE) 13.10.3 - User Enumeration
 https://www.exploit-db.com/exploits/49821
 # Known Gitlab Vuln
