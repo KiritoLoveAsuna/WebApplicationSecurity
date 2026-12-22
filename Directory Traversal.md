@@ -63,7 +63,10 @@ Gobuster file extensions for directory traversal
 ```
 -x php,asp,aspx,jsp,html,htm,js,css,txt,log,bak,conf,ini,env,json,yaml,yml,xml,cgi,zip,tar,gz,rar,7z,sql,db,cfg,old,backup,htpasswd,passwd,htaccess,ts,py,rb,java,pdf,doc,docx,xls,xlsx,ppt,pptx
 ```
-
+### feroxbuster
+```
+feroxbuster -u http://192.168.116.110 -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt
+```
 
 
 
