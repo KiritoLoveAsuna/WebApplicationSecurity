@@ -65,7 +65,7 @@ Gobuster file extensions for directory traversal
 ```
 ### feroxbuster
 ```
-feroxbuster -u http://192.168.116.110 -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt
+feroxbuster -u http://192.168.116.110 -w wordlist --scan-dir-listings
 ```
 
 
